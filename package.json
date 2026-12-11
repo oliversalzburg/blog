@@ -11,6 +11,6 @@
 	"type": "module",
 	"devDependencies": {
 		"@biomejs/biome": "2.4.4",
-		"hugo-extended": "0.155.3"
+		"hugo-extended": "0.171.2"
 	}
 }
