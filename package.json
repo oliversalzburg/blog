@@ -11,6 +11,10 @@
 	"type": "module",
 	"devDependencies": {
 		"@biomejs/biome": "2.4.4",
-		"hugo-extended": "0.171.2"
+		"hugo-extended": "0.171.2",
+		"sass-embedded": "1.106.1"
+	},
+	"allowScripts": {
+		"hugo-extended@0.171.2": true
 	}
 }

@@ -1,5 +1,5 @@
 baseURL = 'https://blog.rm-rf.link/'
-languageCode = 'en-us'
+locale = 'en-us'
 publishDir = '_site'
 theme = "hugo-theme-monochrome"
 title = 'Stacheldraht Blog'
@@ -8,11 +8,14 @@ title = 'Stacheldraht Blog'
 home = ["HTML", "RSS", "JSON"]
 
 [params]
-author = "Oliver Salzburg"
 enable_collapsible_toc = true
 enable_open_graph = true
 enable_site_search = true
 enable_zooming_js = true
+
+[params.author]
+name = "Oliver Salzburg"
+email = "oliver.salzburg@gmail.com"
 
 [taxonomies]
 category = 'categories'
